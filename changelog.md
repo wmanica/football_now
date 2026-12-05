@@ -1,4 +1,9 @@
 # Changelog
+## [7.2.0] - 2026/09/26
+### Changed
+* Bump `Ruby` version to 4.0.10 for project and Dockerfile.
+
+
 ## [7.1.0] - 2026/09/26
 ### Changed
 * Bump `Ruby` version to 4.0.7 for project and Dockerfile.
